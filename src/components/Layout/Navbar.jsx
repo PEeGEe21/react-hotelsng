@@ -13,11 +13,11 @@ const Navbar = () => {
           <img src={Logo} alt="HNG Logo" className="h-7.5" />
         </div>
         <ul className="nav-items flex items-center justify-between h-full flex-wrap">
-          <li className="nav-item">
+          <li className="nav-item border-r border-white flex items-center h-full px-5 relative nav-contact1 group">
             <a href="#" className="text-white">
               <img
                 src={WhatsappLogo}
-                className="whatsapp-icon"
+                className="whatsapp-icon h-[35px]"
                 alt="WhatsApp"
               />
             </a>
@@ -29,7 +29,7 @@ const Navbar = () => {
                 className="phone-icon h-9.5 rounded-full mr-2.5"
               />
               <div className="flex flex-col pr-5 text-white text-sm">
-                <span className="nav-contact-info-text-sm text-[10px] text-[#084482]">
+                <span className="nav-contact-info-text-sm text-[10px] text-[#00aeff]">
                   You can call us to book your hotel
                 </span>
                 <div className="flex">
@@ -78,7 +78,7 @@ const Navbar = () => {
             <div className="flex align-center nav-currency">
               <img
                 src={NigeriaFlag}
-                className="flag-icon mr-4"
+                className="flag-icon  h-7 mr-2.5"
                 alt="WhatsApp"
               />
 
