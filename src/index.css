@@ -1,6 +1,24 @@
 @import "tailwindcss";
 
 :root {
+  --primary-color: #00aeff;
+  --secondary-color: #084482;
+}
+
+* {
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth !important;
+  font-family: "Lato", sans-serif;
+  /* overflow-x: clip; */
+}
+
+/* :root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -110,4 +128,4 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
-}
+} */
